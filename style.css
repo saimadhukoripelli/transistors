@@ -1,0 +1,151 @@
+.container{
+    border-style: solid;
+    width: 1300px;
+    height: 600pxpx;
+    display: flex;
+    flex-wrap: wrap;
+}
+p{
+    opacity: 0;
+    text-align: center;
+    padding: 30px;
+   
+}
+img{
+    width: 100%;
+}
+.child1{
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    margin: 30px;
+    
+    background-color: rgb(17, 88, 150); 
+    
+}
+    .child1>img:hover~p{
+    transition-property: background-color ;
+    background-color: rgb(17, 88, 150); 
+    
+opacity: 1;
+}
+.child1>img:hover{
+    display: none;
+   
+
+}
+.child2{
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    margin: 30px;
+    background-color: brown;
+}
+    .child2>img:hover~p{
+       transition-property: background-color ;
+        background-color: brown;
+        opacity: 1;
+       
+    }
+    .child2>img:hover{
+        display: none;
+    }
+.child3{
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    margin: 30px;
+    background-color: rgb(169, 101, 13);
+}
+.child3>img:hover~p{
+    transition-property: background-color ;
+     background-color: rgb(169, 101, 13);
+     opacity: 1;
+    
+ }
+ .child3>img:hover{
+     display: none;
+ }
+
+.child4{
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    margin: 30px;
+    background-color: rgb(18, 216, 48);
+}
+.child4>img:hover~p{
+    transition-property: background-color ;
+     background-color: rgb(18, 216, 48);
+     opacity: 1;
+    
+ }
+ .child4>img:hover{
+     display: none;
+ }
+.child5{
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    margin: 30px;
+    background-color: rgb(199, 15, 180);
+}
+.child5>img:hover~p{
+    transition-property: background-color ;
+     background-color: rgb(199, 15, 180);
+     opacity: 1;
+    
+ }
+ .child5>img:hover{
+     display: none;
+ }
+.child6{
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    margin: 30px;
+    background-color: rgb(13, 182, 216);
+}
+.child6>img:hover~p{
+    transition-property: background-color ;
+     background-color: rgb(13, 182, 216);
+     opacity: 1;
+    
+ }
+ .child6>img:hover{
+     display: none;
+ }
+.child7{
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    margin: 30px;
+    background-color: rgb(227, 9, 9);
+}
+.child7>img:hover~p{
+    transition-property: background-color ;
+     background-color: rgb(227, 9, 9);
+     opacity: 1;
+    
+ }
+ .child7>img:hover{
+     display: none;
+ }
+.child8{
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    margin: 30px;
+    background-color: rgb(159, 50, 3);
+}
+.child8>img:hover{
+    display: none;
+}
+.child8>img:hover~p{
+    transition-property: background-color ;
+     background-color: rgb(159, 50, 3);
+     opacity: 1;
+     /* transition-duration: 0.3s; */
+    
+ }
+
